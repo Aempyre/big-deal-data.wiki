@@ -1,8 +1,8 @@
 Big data?  
 Big deal!
 
-Data Science?
-A math contrivance!
+Data Science?  
+Mere math contrivance!
 
 Why?
 
