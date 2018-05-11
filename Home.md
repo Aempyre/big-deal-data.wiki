@@ -2,7 +2,7 @@ Big data?
 Big deal!
 
 Data Science?  
-Mere math contrivance!
+A math contrivance!
 
 Why?
 
